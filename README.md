@@ -29,7 +29,7 @@ Highlights:
 
 ## Requirements
 
-- **Godot 4.7 or newer** (developed and tested with Godot 4.7.2 stable, Forward+ renderer).
+- **Godot 4.7.2 or newer** (developed and tested with Godot 4.7.2 stable, Forward+ renderer).
 - No other addons, no dependencies, no external downloads.
 
 ## Install
@@ -167,7 +167,7 @@ MIT © 2026 lemonhall. See [LICENSE](LICENSE). The addon folder carries its own 
 
 ## Godot Asset Store
 
-The repository is structured for the [Godot Asset Store](https://store.godotengine.org/): plugin under `addons/crypt_props/`, MIT license, English metadata, a 16:9 thumbnail and screenshot. Ready-to-paste listing text, tags, AI-usage disclosure and the upload ZIP are prepared in [docs/asset-store-listing.md](docs/asset-store-listing.md) and `dist/`. Submitting requires the publisher's logged-in Godot account (Upload Asset → Addon → choose version ZIP → Submit for review).
+Submitted to the **[Godot Asset Store](https://store.godotengine.org/asset/lemonhall/crypt-graveyard-props-kit)** on 2026-12-17 as version **1.0.0** (Stable); the listing is now **Pending** review by the Godot team. The listing text, tags, AI-usage disclosure, verification notes and the upload ZIP are in [docs/asset-store-listing.md](docs/asset-store-listing.md) and `dist/`.
 
 ## Credits
 

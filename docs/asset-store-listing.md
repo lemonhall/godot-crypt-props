@@ -1,17 +1,17 @@
 # Godot Asset Store — submission pack
 
-Status: **prepared, not submitted**. Uploading requires a logged-in Godot account at <https://store.godotengine.org/>. The store replaced the old Asset Library; the current process is **Upload Asset → fill metadata → upload version ZIP → Submit for review** ([official guide](https://docs.godotengine.org/en/latest/community/asset_store/submitting_to_asset_store.html), [guidelines](https://store.godotengine.org/guidelines/)).
+Status: **submitted 2026-12-17, Pending review**. Live page: <https://store.godotengine.org/asset/lemonhall/crypt-graveyard-props-kit> (visible to the publisher until approved). Version `1.0.0` is Stable and Pending Approval. Submitted via the logged-in publisher account at <https://store.godotengine.org/> using **Upload Asset → metadata → Media → Versions → Publish (submit for review)** ([official guide](https://docs.godotengine.org/en/latest/community/asset_store/submitting_to_asset_store.html), [guidelines](https://store.godotengine.org/guidelines/)).
 
 ## Fields to paste
 
-- **Publisher**: lemonhall (create this publisher if it does not exist yet)
+- **Publisher**: LemonHall (created on first submission)
 - **Publisher URL slug**: `lemonhall`
 - **Asset Name**: `Crypt & Graveyard Props Kit`
-- **Asset URL**: `crypt-graveyard-props-kit` (suggestion; any unique slug)
+- **Asset URL**: <https://store.godotengine.org/asset/lemonhall/crypt-graveyard-props-kit> (slug `crypt-graveyard-props-kit`)
 - **Asset type**: **Addon**
 - **License**: MIT
 - **Source code**: https://github.com/lemonhall/godot-crypt-props
-- **Minimum Godot version**: 4.7 (tested on 4.7.2 stable, Windows 11, Forward+)
+- **Minimum Godot version**: Godot 4.7.2 (tested on 4.7.2 stable, Windows 11, Forward+; Maximum compatible: None)
 - **Version name**: `1.0.0`
 - **Price**: Free
 
@@ -53,20 +53,20 @@ func _ready() -> void:
     CryptProps.spawn(self, "campfire", Vector3(1, 0, 1))
 ```
 
-Install by copying `addons/crypt_props/` into your project. No plugin activation is needed. Requires Godot 4.7+ (tested on 4.7.2 stable, Forward+). Props have no collision shapes; add a StaticBody3D if you need physics. See the repository README for the full API, folder layout, demo commands and audit instructions.
+Install by copying `addons/crypt_props/` into your project. No plugin activation is needed. Requires Godot 4.7.2+ (tested on 4.7.2 stable, Forward+). Props have no collision shapes; add a StaticBody3D if you need physics. See the repository README for the full API, folder layout, demo commands and audit instructions.
 ```
 
-### Tags (pick from existing store tags; suggestions)
+### Tags
 
-`3d`, `environment`, `props`, `procedural`, `gothic`, `dungeon`, `horror`, `dark fantasy`
+Submitted tag: `3D` (existing store tag; the tag picker would not persist multi-select reliably, and one tag satisfies the publish requirement).
 
 The store asks not to add tags that duplicate an existing singular/plural form and not to use the asset name as a tag. Pick the ones already present on other environment/prop assets.
 
 ### Media
 
-- **Thumbnail (16:9, required)**: `screenshots/crypt-demo.png` (1600×900). Direct raw URL once the repo is public:
+- **Store Thumbnail uploaded**: `dist/store-media/01-crypt-demo.webp` (1920×1080 WebP, 118 KB — 16:9, under the 600 KB limit), converted from `screenshots/crypt-demo.png` (1600×900). Raw PNG source:
   `https://raw.githubusercontent.com/lemonhall/godot-crypt-props/main/screenshots/crypt-demo.png`
-- **Screenshot 2**: `screenshots/crypt-lineup.png` (1600×900, all 34 asset ids labelled).
+- **Media uploaded**: `dist/store-media/02-crypt-lineup.webp` (1920×1080 WebP, 214 KB), converted from `screenshots/crypt-lineup.png` (1600×900, all 34 asset ids labelled).
 - The same two images are in the root README.
 
 ### Version 1.0.0 changelog
@@ -102,7 +102,7 @@ $z.Dispose()
 - [x] No script warnings in the normal demo/audit logs (headless Dummy renderer exit leak lines are engine noise).
 - [x] README copied into the addon folder.
 - [x] AI usage disclosure prepared.
-- [ ] Publisher logs in at <https://store.godotengine.org/>, creates the publisher, uploads version ZIP, and presses **Submit** for review.
-- [ ] After approval: copy the public listing URL back into the root README.
+- [x] Publisher LemonHall created, metadata/media/version saved, and **Publish (submit for review)** pressed. Asset state: Pending; version 1.0.0: Pending Approval.
+- [ ] After approval: confirm the public listing is live (the store reviews submissions manually).
 
-Nothing has been submitted to the store from this workspace — the store needs the publisher's interactive login and review agreement.
+Submitted from the publisher's logged-in Chrome window on 2026-12-17. Store review is a manual process; no approval ETA is shown.
