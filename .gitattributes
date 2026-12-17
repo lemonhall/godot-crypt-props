@@ -1,0 +1,9 @@
+# Normalize line endings for text files.
+* text=auto eol=lf
+
+# Keep generated screenshots out of GitHub's language statistics.
+screenshots/* linguist-documentation
+docs/* linguist-documentation
+*.png binary
+*.jpg binary
+*.zip binary

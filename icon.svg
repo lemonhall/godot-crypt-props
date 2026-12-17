@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.36" r="0.8">
+      <stop offset="0" stop-color="#28354d"/>
+      <stop offset="1" stop-color="#0b0f18"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d6dbe6"/>
+      <stop offset="1" stop-color="#7c8597"/>
+    </linearGradient>
+    <radialGradient id="ember" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd98a" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#ff8a3c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff5b1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="22" fill="url(#bg)"/>
+  <circle cx="64" cy="86" r="44" fill="url(#ember)"/>
+  <path d="M35 103V53c0-17 12-29 29-29s29 12 29 29v50z" fill="url(#stone)"/>
+  <path d="M35 94h58v9H35z" fill="#5a6273"/>
+  <path d="M27 103h74v9H27z" fill="#3e4655"/>
+  <path d="M52 45h24v8H52zM60 37h8v24h-8z" fill="#2c3445"/>
+  <path d="M23 108c4-27 18-39 41-39s37 12 41 39z" fill="#05070b" opacity="0.42"/>
+  <circle cx="101" cy="30" r="2" fill="#b8d6ff" opacity="0.8"/>
+  <circle cx="23" cy="43" r="1.5" fill="#ffd58a" opacity="0.8"/>
+  <circle cx="107" cy="68" r="1.3" fill="#ffb36b" opacity="0.7"/>
+</svg>

@@ -1,0 +1,14 @@
+# Godot 4 cache and imported files
+.godot/
+*.translation
+
+# local build / logs / temp
+dist/
+*.log
+*.log.err
+*.err
+*.tmp
+_patch_*
+__pycache__/
+Thumbs.db
+.DS_Store
